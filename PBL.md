@@ -1,3 +1,5 @@
+* [scratch ideas](https://scratch.mit.edu/ideas)
+* [scratch explore](https://scratch.mit.edu/explore/projects/all)
 * [raspberrypi projects](https://projects.raspberrypi.org/en)
 * [adafruit learn](https://learn.adafruit.com/)
 * [microbit projects](https://microbit.org/projects/)
