@@ -4,10 +4,10 @@
 	*  asyncio(异步/并法)
           *  aiohttp
           *  Starlette
-	*  opencv
+	*  OpenCV
 	*  brython（js实现的python）
 	*  websocket
-	*  mqtt
+
 *  JavaScript
 	*  Scratch3
 		* extensions
@@ -32,6 +32,9 @@
 	* webthings
         * Home Assistant
 	* CodeLab Adapter
+            *  ZeroMQ
+	*  mqtt
+        
 *  文档
 	* markdown
 	* 静态
