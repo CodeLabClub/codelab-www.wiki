@@ -12,4 +12,4 @@
 *  支持SSO（oauth2?）, 与[作品社区](https://scratch.codelab.club/)打通用户系统
 
 # 栏目分区
-
+*  在discourse里动态添加
