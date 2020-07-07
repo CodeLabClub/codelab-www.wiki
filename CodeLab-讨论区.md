@@ -1,3 +1,11 @@
+# 介绍
+与[scratch discuss](https://scratch.mit.edu/discuss/)职责相同，作为作品社区的补充。
+
+# 域名
 *  discuss.codelab.club
+
+# 技术栈
 *  [discourse](https://github.com/discourse/discourse/blob/master/docs/INSTALL-cloud.md)
     *  [Running other websites on the same machine as Discourse](https://meta.discourse.org/t/running-other-websites-on-the-same-machine-as-discourse/17247)
+
+# 栏目分区
